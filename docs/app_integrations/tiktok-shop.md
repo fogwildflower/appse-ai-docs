@@ -91,50 +91,39 @@ Then click **Manage scope** (4). Search for each scope by name (1) and turn it o
 
 #### 3. Open the Credential Form
 
-Go to **Credentials** and click **Add Credentials** at the top right. Under **Select App**, search for **TikTok** (1) and choose **TikTok Shop** (2).
+Go to **Credentials** and click **Add Credentials** at the top right. Under **Select App**, search for **TikTok** (1) and choose **TikTok Shop** (2). The **Configure Credentials** form opens.
 
 <img src="/img/credentials/tiktok-shop/select-app-tiktok-shop.png" alt="appse ai TikTok Shop select app" width="450"/>
 
-Under **Select Authentication**, pick **Custom app, any region**.
-
-<img src="/img/credentials/tiktok-shop/select-custom-app-tiktok-shop.png" alt="appse ai TikTok Shop select Custom app credential" width="365"/>
-
-#### 4. Enter a Name, Region, and App Key
+#### 4. Fill In the Credential Form
 
 On **Configure Credentials**:
 
 1. Enter a **Connection Name** (1).
 2. Choose your **Region** (2): **United States** or **Global**. It must match the Partner Center where you created the app. If it doesn't, TikTok's authorization page refuses the app.
-3. Paste your **App key** (3).
+3. Paste your **App key** (3) and **App secret** (4).
+4. Paste your app's **ID** into **Service ID** (5).
+5. Enter your **Shop code** (6). See [Find Your Shop Code](#find-your-shop-code).
+6. Click the copy icon next to **Redirect URL** (7).
 
-<img src="/img/credentials/tiktok-shop/select-region-tiktok-shop.png" alt="appse ai TikTok Shop connection name, region and App key" width="450"/>
+<img src="/img/credentials/tiktok-shop/configure-credentials-tiktok-shop.png" alt="appse ai TikTok Shop Configure Credentials form for the custom app" width="450"/>
 
-#### 5. Enter Your App Secret and Service ID
+#### 5. Add the Redirect URL to Your App and Authorize
 
-Scroll down. Paste your **App secret** (1) and your app's **ID** into **Service ID** (2).
-
-<img src="/img/credentials/tiktok-shop/enter-app-details-custom-app-tiktok-shop.png" alt="appse ai TikTok Shop enter App secret and Service ID" width="450"/>
-
-#### 6. Enter Your Shop Code and Copy the Redirect URL
-
-1. Enter your **Shop code** (1). See [Find Your Shop Code](#find-your-shop-code).
-2. Click the copy icon next to **Redirect URL** (2).
-3. In Partner Center, open your custom app, scroll to **Basic Information**, paste the value into **Redirect URL**, and save.
-4. Back in appse ai, click **Save & Authorize** (3).
-
-<img src="/img/credentials/tiktok-shop/copy-redirect-url-tiktok-shop.png" alt="appse ai TikTok Shop shop code and redirect URL" width="450"/>
+1. In Partner Center, open your custom app, scroll to **Basic Information**, paste the value into **Redirect URL**, and save.
+2. Back in appse ai, click **Save & Authorize** (8).
 
 :::warning
 Save the Redirect URL in Partner Center **before** you click **Save & Authorize**. TikTok sends the authorization only to the address saved on your app, so authorization fails if this step is skipped.
 :::
 
-#### 7. Log In to TikTok
+#### 6. Log In to TikTok
 
 TikTok Shop opens in a new window. Enter the email or username and password of the TikTok account that owns the shop (1), then click **Log in** (2).
 
 <img src="/img/credentials/tiktok-shop/tiktok-shop-login.png" alt="appse ai TikTok Shop TikTok login" width="500"/>
 
-#### 8. Install Your App on Your Shop
+#### 7. Install Your App on Your Shop
 
 TikTok Shop Seller Center opens the **Install** page for your custom app. The screenshot below shows appse ai; you'll see your own app's name.
 
@@ -148,7 +137,7 @@ TikTok Shop Seller Center opens the **Install** page for your custom app. The sc
 If your app was connected to this shop before, TikTok titles this page **Renew**. Keep **Reauthorize only** under **Renew options** and click **Install**.
 :::
 
-#### 9. Authorize Access
+#### 8. Authorize Access
 
 Review the data your app will be able to access, tick the acknowledgement (1), and click **Authorize** (2).
 
@@ -162,7 +151,7 @@ TikTok confirms with **Authorized** and returns you to appse ai within a few sec
 You can stop sharing data with your app at any time in TikTok Shop Seller Center under **Apps & services** > **App store** > **My apps and incidents**.
 :::
 
-#### 10. Confirm the Connection
+#### 9. Confirm the Connection
 
 appse ai checks that the shop code you entered belongs to the account that authorized, then validates and saves the credential. The new connection appears under **Credentials** with a green check.
 

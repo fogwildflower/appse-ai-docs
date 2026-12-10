@@ -5,9 +5,6 @@ slug: /app-integrations/tiktok-shop/
 unlisted: true
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
-
 TikTok Shop is TikTok's social commerce marketplace. Sellers use it to list products, sell through videos and LIVE streams, fulfil orders, and receive payouts. Connecting TikTok Shop to appse ai lets you automate order processing, product and catalog management, stock and price sync, shipment confirmation, and financial reconciliation, all from your AI-powered workflows.
 
 ---
@@ -20,12 +17,7 @@ Before you create a TikTok Shop credential in appse ai, make sure you have a [Ti
 
 :::
 
-appse ai offers two ways to connect. Pick the one that matches your shop's region:
-
-| Credential Type                           | Use it when                                                                                                                      | What you need                                                                                                      |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| **Public app for US shops (Recommended)** | Your shop sells in the **United States**. You connect through appse ai's own TikTok Shop app, so you don't need to create an app. | Your **Shop code**                                                                                                 |
-| **Custom app, any region**                | Your shop sells in the **UK, EU, or any other market**, or you prefer to connect US shops through an app your organization owns. | Your own app from TikTok Shop Partner Center: **App key**, **App secret**, **Service ID**, plus your **Shop code** |
+appse ai connects to TikTok Shop through a **custom app** that your organization creates in TikTok Shop Partner Center. It works for shops in any region: the United States, the UK, the EU, and other markets.
 
 :::note
 **One connection works with one shop.** If you run several shops, for example a US shop and a UK shop, create a separate credential for each.
@@ -33,7 +25,7 @@ appse ai offers two ways to connect. Pick the one that matches your shop's regio
 
 ### Find Your Shop Code
 
-Both credential types ask for your **Shop code**. This is a short code such as `ACMEUS`.
+The credential asks for your **Shop code**. This is a short code such as `ACMEUS`.
 
 1. Log in to [TikTok Shop Seller Center](https://seller.tiktokshop.com/).
 2. Click your **shop name** at the top right of Seller Center (1).
@@ -46,87 +38,6 @@ You can also find it in Seller Center under **Settings**: open **Set up shop** (
 <img src="/img/credentials/tiktok-shop/find-shop-code-settings-tiktok-shop.png" alt="appse ai TikTok Shop shop code on the Seller Center Set up shop page" width="700"/>
 
 appse ai uses this code to choose the right shop after you authorize, so it must match a shop on the TikTok account you sign in with.
-
-<Tabs>
-  <TabItem value="public-app" label="Public app for US shops (Recommended)" default>
-
-### Required Fields
-
-| Field               | Description                                                                         |
-| ------------------- | ----------------------------------------------------------------------------------- |
-| **Connection Name** | A label to identify this credential within appse ai.                                |
-| **Shop code**       | Your TikTok Shop shop code, shown under your shop name in Seller Center, for example `ACMEUS`. |
-
-:::note
-The Public app works only for shops that sell in the **United States**. For UK, EU, and other shops, use the **Custom app, any region** tab.
-:::
-
-### Step-by-Step Guide
-
-#### 1. Open the Credential Form
-
-Go to **Credentials** and click **Add Credentials** at the top right. Under **Select App**, search for **TikTok** (1) and choose **TikTok Shop** (2).
-
-<img src="/img/credentials/tiktok-shop/select-app-tiktok-shop.png" alt="appse ai TikTok Shop select app" width="450"/>
-
-Under **Select Authentication**, pick **Public app for US shops (Recommended)**.
-
-<img src="/img/credentials/tiktok-shop/select-public-app-tiktok-shop.png" alt="appse ai TikTok Shop select Public app credential" width="365"/>
-
-#### 2. Enter Your Shop Code
-
-On **Configure Credentials**, enter a **Connection Name** (1) and paste the **Shop code** you copied from Seller Center (2).
-
-<img src="/img/credentials/tiktok-shop/enter-shop-code-public-app-tiktok-shop.png" alt="appse ai TikTok Shop enter shop code" width="450"/>
-
-#### 3. Save and Authorize
-
-Click **Save & Authorize**. TikTok opens in a new window.
-
-<img src="/img/credentials/tiktok-shop/click-save-authorize-public-app-tiktok-shop.png" alt="appse ai TikTok Shop Public app save and authorize button" width="450"/>
-
-#### 4. Log In to TikTok
-
-Enter the email or username and password of the TikTok account that owns the shop (1), then click **Log in** (2).
-
-<img src="/img/credentials/tiktok-shop/tiktok-shop-login.png" alt="appse ai TikTok Shop TikTok login" width="500"/>
-
-#### 5. Install appse ai on Your Shop
-
-TikTok Shop Seller Center opens the **Install** page for appse ai.
-
-1. Check that **Authorized shop** is the shop you are connecting (1).
-2. Leave **Duration of partner access** set to **Unlimited** (2). If you choose a limited duration, appse ai loses access when it ends and you must reconnect.
-3. Click **Install** (3).
-
-<img src="/img/credentials/tiktok-shop/tiktok-shop-install-public-app.png" alt="appse ai TikTok Shop install appse ai on the shop" width="700"/>
-
-:::note
-If appse ai was connected to this shop before, TikTok titles this page **Renew**. Keep **Reauthorize only** under **Renew options** and click **Install**.
-:::
-
-#### 6. Authorize Access
-
-Review the data appse ai will be able to access, tick the acknowledgement (1), and click **Authorize** (2).
-
-<img src="/img/credentials/tiktok-shop/tiktok-shop-authorize-public-app.png" alt="appse ai TikTok Shop authorize appse ai app" width="700"/>
-
-TikTok confirms with **Authorized** and returns you to appse ai within a few seconds.
-
-<img src="/img/credentials/tiktok-shop/tiktok-shop-authorized.png" alt="appse ai TikTok Shop authorization confirmed" width="700"/>
-
-:::tip
-You can stop sharing data with appse ai at any time in TikTok Shop Seller Center under **Apps & services** > **App store** > **My apps and incidents**.
-:::
-
-#### 7. Confirm the Connection
-
-appse ai checks that the shop code you entered belongs to the account you signed in with, then validates and saves the credential. The new connection appears under **Credentials** with a green check.
-
-<img src="/img/credentials/tiktok-shop/credential-connected-tiktok-shop.png" alt="appse ai TikTok Shop connection successful" width="700"/>
-
-  </TabItem>
-  <TabItem value="custom-app" label="Custom app, any region">
 
 ### Required Fields
 
@@ -217,34 +128,57 @@ Scroll down. Paste your **App secret** (1) and your app's **ID** into **Service 
 Save the Redirect URL in Partner Center **before** you click **Save & Authorize**. TikTok sends the authorization only to the address saved on your app, so authorization fails if this step is skipped.
 :::
 
-#### 7. Authorize the App in TikTok Shop
+#### 7. Log In to TikTok
 
-TikTok Shop opens in a new window. You'll see the same screens as in the **Public app for US shops (Recommended)** tab (steps 4 to 6), with your custom app's name in place of appse ai:
+TikTok Shop opens in a new window. Enter the email or username and password of the TikTok account that owns the shop (1), then click **Log in** (2).
 
-1. Log in with the TikTok Shop seller account that owns the shop.
-2. On the **Install** page, check **Authorized shop**, leave **Duration of partner access** set to **Unlimited**, and click **Install**.
-3. Review the permissions, tick the acknowledgement, and click **Authorize**.
+<img src="/img/credentials/tiktok-shop/tiktok-shop-login.png" alt="appse ai TikTok Shop TikTok login" width="500"/>
 
-#### 8. Confirm the Connection
+#### 8. Install Your App on Your Shop
+
+TikTok Shop Seller Center opens the **Install** page for your custom app. The screenshot below shows appse ai; you'll see your own app's name.
+
+1. Check that **Authorized shop** is the shop you are connecting (1).
+2. Leave **Duration of partner access** set to **Unlimited** (2). If you choose a limited duration, appse ai loses access when it ends and you must reconnect.
+3. Click **Install** (3).
+
+<img src="/img/credentials/tiktok-shop/tiktok-shop-install-app.png" alt="appse ai TikTok Shop install the app on the shop" width="700"/>
+
+:::note
+If your app was connected to this shop before, TikTok titles this page **Renew**. Keep **Reauthorize only** under **Renew options** and click **Install**.
+:::
+
+#### 9. Authorize Access
+
+Review the data your app will be able to access, tick the acknowledgement (1), and click **Authorize** (2).
+
+<img src="/img/credentials/tiktok-shop/tiktok-shop-authorize-app.png" alt="appse ai TikTok Shop authorize the app" width="700"/>
+
+TikTok confirms with **Authorized** and returns you to appse ai within a few seconds.
+
+<img src="/img/credentials/tiktok-shop/tiktok-shop-authorized.png" alt="appse ai TikTok Shop authorization confirmed" width="700"/>
+
+:::tip
+You can stop sharing data with your app at any time in TikTok Shop Seller Center under **Apps & services** > **App store** > **My apps and incidents**.
+:::
+
+#### 10. Confirm the Connection
 
 appse ai checks that the shop code you entered belongs to the account that authorized, then validates and saves the credential. The new connection appears under **Credentials** with a green check.
 
 <img src="/img/credentials/tiktok-shop/credential-connected-tiktok-shop.png" alt="appse ai TikTok Shop connection successful" width="700"/>
-
-  </TabItem>
-</Tabs>
 
 ### Troubleshooting
 
 | Message or Symptom                                                                       | What to Do                                                                                                                                                                         |
 | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **No shop with code … is authorized on this TikTok account. Shops found: …**             | The shop code doesn't match a shop on the account you signed in with. Use one of the codes listed, or sign in with the account that owns the shop, then authorize again.           |
-| **Authorization cancelled**                                                              | The TikTok window was closed or access was denied. For a Custom app, also check that the app's Redirect URL in Partner Center matches the appse ai **Redirect URL** exactly.        |
+| **Authorization cancelled**                                                              | The TikTok window was closed or access was denied. Also check that the app's Redirect URL in Partner Center matches the appse ai **Redirect URL** exactly.        |
 | **That link has already been used. Authorize again.**                                    | The authorization was submitted twice, for example by a double-click. Click **Save & Authorize** again.                                                                         |
 | TikTok's authorization page refuses the app                                              | Your **Region** doesn't match the Partner Center your app was created in. Change the region and authorize again.                                                                   |
 | **The shop code changed after TikTok Shop was authorized. Open the credential and authorize again.** | You edited the shop code after connecting. Open the credential and click **Save & Authorize** so appse ai links the new shop.                                       |
 | **TikTok Shop access was removed or has expired. Reconnect TikTok Shop.**                | The authorization was revoked in Seller Center or has expired. Open the credential and authorize again.                                                                            |
-| A step fails with a missing scope or access denied error                                 | Custom app only: enable the required API scope on your app in Partner Center, then authorize again so the new scope is granted.                                                    |
+| A step fails with a missing scope or access denied error                                 | Enable the required API scope on your app in Partner Center, then authorize again so the new scope is granted.                                                    |
 
 :::tip
 appse ai refreshes your TikTok Shop access automatically. You only need to authorize again if the seller account revokes access or you change the shop code.
